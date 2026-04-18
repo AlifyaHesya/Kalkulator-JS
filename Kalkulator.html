@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kalkulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="kalkulator">
+        <input type="text" id="display" disabled>
+        <div class="button">
+            <button class="btn" onclick="apendValue('7')">7</button>
+            <button class="btn" onclick="apendValue('8')">8</button>
+            <button class="btn" onclick="apendValue('9')">9</button>
+            <button class="btn operator" onclick="apendValue('/')">/</button>
+            <button class="btn" onclick="apendValue('4')">4</button>
+            <button class="btn" onclick="apendValue('5')">5</button>
+            <button class="btn" onclick="apendValue('6')">6</button>
+            <button class="btn operator" onclick="apendValue('*')">X</button>
+            <button class="btn" onclick="apendValue('1')">1</button>
+            <button class="btn" onclick="apendValue('2')">2</button>
+            <button class="btn" onclick="apendValue('3')">3</button>
+            <button class="btn operator" onclick="apendValue('-')">-</button>
+            <button class="btn" onclick="apendValue('0')">0</button>
+            <button class="btn" onclick="apendValue('.')">.</button>
+            <button class="btn operator" onclick="calculate()">=</button>
+            <button class="btn operator" onclick="apendValue('+')">+</button>
+            <button class="btn clear" onclick="clearDisplay()">Reset</button>
+        </div>
+
+        <script src="script.js"></script>
+    
+</body>
+</html>
